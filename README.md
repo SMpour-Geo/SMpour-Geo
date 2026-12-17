@@ -1,6 +1,7 @@
 
 # S. Mousavipour
-### Senior Geospatial Analyst | GIS • GeoAI • Remote Sensing • R Shiny
+### Senior Geospatial Analyst 
+Enterprise GIS · Spatial Data Engineering · GIS Automation · GeoAI
 
 📍 Auckland, New Zealand
 
