@@ -2,6 +2,7 @@
 # S. Mousavipour
 ### Senior Geospatial Analyst 
 Enterprise GIS · Spatial Data Engineering · GIS Automation · GeoAI
+ArcGIS Pro   ArcGIS Online QGIS  FME  Python  SQL  R  Shiny  Remote Sensing  UAV & LiDAR  
 
 📍 Auckland, New Zealand
 
